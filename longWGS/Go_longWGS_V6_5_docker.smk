@@ -1342,10 +1342,10 @@ for sample in samples:
     autocycler_gfa_path = os.path.join(autocycler_dir, sample, "autocycler_out", "consensus_assembly.gfa")
     dnaapler_gfa_path = os.path.join(autocycler_dir, sample, "autocycler_out", "consensus_assembly.reoriented.gfa")
     dnaapler_fasta_path = os.path.join(autocycler_dir, sample, "autocycler_out", "consensus_assembly.reoriented.fasta")
-    medaka_final_path = os.path.join(medaka_dir, f"{sample}_final_assembly.fasta")
+    medaka_final_path = os.path.join(medaka_dir, f"{{sample}}_final_assembly.fasta")
     quast_report_path = os.path.join(quast_dir, sample, "report.txt")
     checkm2_report_path = os.path.join(checkm2_dir, sample, "quality_report.tsv")
-    coverage_tsv_path = os.path.join(cov_dir, sample, f"{sample}_contig_mean_depth.tsv")
+    coverage_tsv_path = os.path.join(cov_dir, sample, f"{{sample}}_contig_mean_depth.tsv")
     status_rows.append({{
         "sample": sample,
         "qc_clean_fastq": os.path.exists(os.path.join(qc_dir, f"{{sample}}.clean.fastq.gz")),
