@@ -9,7 +9,7 @@ ONT bacterial WGS workflow for assembly, polishing, QC, coverage, and annotation
 Entrypoint
 ----------
 
-``longWGS/Go_longWGS_V1_1.sh``
+``Go_longWGS.sh``
 
 Core features
 -------------
@@ -34,7 +34,7 @@ Run
 
 .. code-block:: bash
 
-   ./longWGS/Go_longWGS_V1_1.sh -i IN -o OUT -d DB -M strict -K
+   bash Go_longWGS.sh -i IN -o OUT -d DB -M strict -K
 
 Permissive mode
 ---------------
@@ -44,4 +44,4 @@ even if some Bakta jobs fail.
 
 .. code-block:: bash
 
-   ./longWGS/Go_longWGS_V1_1.sh -i IN -o OUT -d DB -M permissive -K
+   bash Go_longWGS.sh -i IN -o OUT -d DB -M permissive -K

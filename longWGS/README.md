@@ -42,10 +42,10 @@ Bacterial ONT WGS workflow for assembly, polishing, QC, coverage, Kraken2 contam
 
 ## Current Entrypoint
 
-Use `Go_longWGS_V1_1.sh` as the current wrapper.
+Use `Go_longWGS.sh` as the current wrapper.
 
 ```bash
-./longWGS/Go_longWGS_V1_1.sh -h
+bash Go_longWGS.sh -h
 ```
 
 Current wrapper target Snakefile: `Go_longWGS_V6_3_docker.smk`
@@ -196,7 +196,7 @@ The same rename-table convention is also supported by `Go_rename_barcodes.sh` fo
 ## Quick Start
 
 ```bash
-./longWGS/Go_longWGS_V1_1.sh \
+bash Go_longWGS.sh \
   -i /data/projects/ProjectA/fastq \
   -o /data/projects/ProjectA/output \
   -d /data/kpark-db/longWGS \
@@ -281,25 +281,25 @@ Prefilter artifacts:
 Dry-run:
 
 ```bash
-./longWGS/Go_longWGS_V1_1.sh -i IN -o OUT -d DB -n
+bash Go_longWGS.sh -i IN -o OUT -d DB -n
 ```
 
 Production run (recommended):
 
 ```bash
-./longWGS/Go_longWGS_V1_1.sh -i IN -o OUT -d DB -M strict -K
+bash Go_longWGS.sh -i IN -o OUT -d DB -M strict -K
 ```
 
 Enable porechop:
 
 ```bash
-./longWGS/Go_longWGS_V1_1.sh -i IN -o OUT -d DB -p 1 -M strict -K
+bash Go_longWGS.sh -i IN -o OUT -d DB -p 1 -M strict -K
 ```
 
 Finish the run and still write the summary workbook even if some Bakta jobs fail:
 
 ```bash
-./longWGS/Go_longWGS_V1_1.sh -i IN -o OUT -d DB -M permissive -K
+bash Go_longWGS.sh -i IN -o OUT -d DB -M permissive -K
 ```
 
 ## Troubleshooting

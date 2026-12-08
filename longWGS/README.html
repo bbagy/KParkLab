@@ -60,7 +60,7 @@
   </ul>
 
   <h2>Current Wrapper</h2>
-  <pre><code>./longWGS/Go_longWGS_V1_1.sh -h</code></pre>
+  <pre><code>bash Go_longWGS.sh -h</code></pre>
   <p>Current wrapper target Snakefile: <code>Go_longWGS_V6_3_docker.smk</code></p>
 
   <h2>Merge &amp; Rename</h2>
@@ -98,7 +98,7 @@ bash Go_merge_rename.sh -i fastq_pass -o merged_fastqs -m rename_map.tsv</code><
 bash Go_merge_rename_V1_0.sh -i fastq_pass -o merged_fastqs -m rename_map.tsv --merge-until-size 500M</code></pre>
 
   <h2>Quick Start</h2>
-  <pre><code>./longWGS/Go_longWGS_V1_1.sh \
+  <pre><code>bash Go_longWGS.sh \
   -i /data/projects/ProjectA/fastq \
   -o /data/projects/ProjectA/output \
   -d /data/kpark-db/longWGS \
@@ -131,16 +131,16 @@ bash Go_merge_rename_V1_0.sh -i fastq_pass -o merged_fastqs -m rename_map.tsv --
 
   <h2>Common Runs</h2>
   <pre><code># dry-run
-./longWGS/Go_longWGS_V1_1.sh -i IN -o OUT -d DB -n
+bash Go_longWGS.sh -i IN -o OUT -d DB -n
 
 # production
-./longWGS/Go_longWGS_V1_1.sh -i IN -o OUT -d DB -M strict -K
+bash Go_longWGS.sh -i IN -o OUT -d DB -M strict -K
 
 # enable porechop
-./longWGS/Go_longWGS_V1_1.sh -i IN -o OUT -d DB -p 1 -M strict -K
+bash Go_longWGS.sh -i IN -o OUT -d DB -p 1 -M strict -K
 
 # continue to summary workbook even if some Bakta jobs fail
-./longWGS/Go_longWGS_V1_1.sh -i IN -o OUT -d DB -M permissive -K</code></pre>
+bash Go_longWGS.sh -i IN -o OUT -d DB -M permissive -K</code></pre>
 
   <h2>Output Layout</h2>
   <pre><code>OUTDIR/
